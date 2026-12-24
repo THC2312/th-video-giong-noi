@@ -1,7 +1,7 @@
 {
-  "phien_ban": "1.6.0",
+  "phien_ban": "1.6.1",
   "nen": 1,
-  "goi": "https://raw.githubusercontent.com/THC2312/th-video-giong-noi/main/capnhat/THGiongNoiAI_1.6.0.zip",
-  "sha256": "a3fc73dcceb68c118da15b165927bebab1f87b107b82fdcc70fd0e6abf595844",
-  "ghi_chu": "Xem phim nước ngoài ngay trong phần mềm, có phụ đề tiếng Việt và giọng đọc. Dịch ngay trên máy, không giới hạn."
+  "goi": "https://raw.githubusercontent.com/THC2312/th-video-giong-noi/main/capnhat/THGiongNoiAI_1.6.1.zip",
+  "sha256": "496ed07b3782466d3f7af0ee20896363fc8002e1b7af36caf210dd44f3a25568",
+  "ghi_chu": "Phiên dịch phim: giọng Việt đọc kịp phim, không còn bỏ câu. Nghe nhanh hơn nhiều lần, phim tự chờ khi lời thoại dồn dập."
 }
