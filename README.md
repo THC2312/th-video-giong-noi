@@ -11,6 +11,7 @@ Vào [trang tải bản mới nhất](https://github.com/THC2312/th-video-giong-
 
 ## Làm được gì
 
+- Xem phim nước ngoài ngay trong phần mềm, có phụ đề tiếng Việt và giọng đọc, dịch ngay trên máy
 - Làm video từ kịch bản: tự chia cảnh, lấy hình, đọc lời, thêm phụ đề và nhạc
 - 40 giọng đọc dùng ngay, nam và nữ, đủ ba miền Bắc, Trung, Nam
 - Đính kèm văn bản để đọc vào video có sẵn
@@ -22,3 +23,7 @@ Vào [trang tải bản mới nhất](https://github.com/THC2312/th-video-giong-
 
 Từ bản 1.4.0, phần mềm tự tải bản mới khi có mạng và dùng từ lần mở sau. Có thể tắt trong mục "Giới thiệu, cập nhật".
 Các bản từ 1.3.0 trở về trước cần cài bản mới đè lên một lần.
+
+## Ghi nhận
+
+Bộ dịch Anh - Việt trên máy dùng mô hình [quickmt-en-vi](https://huggingface.co/quickmt/quickmt-en-vi), giấy phép CC BY 4.0.

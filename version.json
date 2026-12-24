@@ -1,7 +1,7 @@
 {
-  "phien_ban": "1.4.0",
+  "phien_ban": "1.6.0",
   "nen": 1,
-  "goi": "https://raw.githubusercontent.com/THC2312/th-video-giong-noi/main/capnhat/THGiongNoiAI_1.4.0.zip",
-  "sha256": "937cab08eccd86e6e632dfe1fa2f017e4cf3ec5b055c28d904ed798020ee2499",
-  "ghi_chu": "Làm video từ kịch bản. Cắt, ghép, sửa ảnh. Tự cập nhật bản mới."
+  "goi": "https://raw.githubusercontent.com/THC2312/th-video-giong-noi/main/capnhat/THGiongNoiAI_1.6.0.zip",
+  "sha256": "a3fc73dcceb68c118da15b165927bebab1f87b107b82fdcc70fd0e6abf595844",
+  "ghi_chu": "Xem phim nước ngoài ngay trong phần mềm, có phụ đề tiếng Việt và giọng đọc. Dịch ngay trên máy, không giới hạn."
 }
